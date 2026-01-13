@@ -1,0 +1,59 @@
+{
+  "size": {
+    "width": 2500,
+    "height": 1686
+  },
+  "selected": true,
+  "name": "richmenu2",
+  "chatBarText": "water",
+  "areas": [
+    {
+      "bounds": {
+        "x": 9,
+        "y": 3,
+        "width": 1205,
+        "height": 801
+      },
+      "action": {
+        "type": "message",
+        "text": "help"
+      }
+    },
+    {
+      "bounds": {
+        "x": 1300,
+        "y": 79,
+        "width": 1100,
+        "height": 738
+      },
+      "action": {
+        "type": "message",
+        "text": "ping"
+      }
+    },
+    {
+      "bounds": {
+        "x": 10,
+        "y": 836,
+        "width": 1239,
+        "height": 831
+      },
+      "action": {
+        "type": "message",
+        "text": "hello"
+      }
+    },
+    {
+      "bounds": {
+        "x": 1265,
+        "y": 833,
+        "width": 1235,
+        "height": 834
+      },
+      "action": {
+        "type": "message",
+        "text": "pushme"
+      }
+    }
+  ]
+}
